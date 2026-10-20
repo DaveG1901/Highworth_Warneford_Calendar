@@ -326,21 +326,6 @@ CATEGORIES:General
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:1208@warnefordschool.org
-SEQUENCE:0
-DTSTAMP:20260922T170615Z
-LAST-MODIFIED:20260922T170615Z
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
-SUMMARY:Buscot Charity Day (Non Uniform)
-DESCRIPTION:https://www.warnefordschool.org/calendar/?calid=1&pid=9&viewid=
- 1&event=1208
-URL:https://www.warnefordschool.org/calendar/?calid=1&pid=9&viewid=1&event=
- 1208
-CATEGORIES:General
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:1209@warnefordschool.org
 SEQUENCE:0
 DTSTAMP:20260922T170615Z
