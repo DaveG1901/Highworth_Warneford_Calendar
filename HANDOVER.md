@@ -212,9 +212,9 @@ Flagged honestly, because these are where it will bite.
 
 ## 9. The preferred ending
 
-The school has not yet been asked whether their website provider can publish
-an official iCal feed. Calendar sync is a feature their platform vendor sells,
-so it is plausible they can simply switch it on. Worth asking.
+The school was asked in December 2026 whether their website provider can
+publish an official iCal feed. Calendar sync is a feature their platform
+vendor sells, so it is plausible they can simply switch it on.
 
 If that ever happens, subscribe to theirs and delete this repo. An official
 feed is authoritative, won't break when they redesign the site, and won't make
